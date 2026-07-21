@@ -445,7 +445,7 @@
             },
             // NIVEL 1
             {
-                title: "Nivel 1: Sumas y Restas",
+                title: "Nivel 1: Básico",
                 step1: "X + 4 = 9",
                 step2: "X = 9 - 4",
                 startLeftText: "+4", rightText: "9",
@@ -455,7 +455,7 @@
                 targetValue: 5
             },
             {
-                title: "Nivel 1: Sumas y Restas",
+                title: "Nivel 1: Básico",
                 step1: "X - 3 = 7",
                 step2: "X = 7 + 3",
                 startLeftText: "-3", rightText: "7",
@@ -464,77 +464,89 @@
                 finalPrompt: "Calcula la SUMA: 7 + 3",
                 targetValue: 10
             },
-            {
-                title: "Nivel 1: Varios Números",
-                step1: "X + 3 - 1 = 8",
-                step2: "X = 8 - 2",
-                startLeftText: "+2", rightText: "8",
-                moveTerm: { text: "+2", correctOpText: "-2" },
-                bridgeQuestion: { options: ["-", "+"], correct: "-" },
-                finalPrompt: "Resuelve la RESTA: 8 - 2",
-                targetValue: 6
-            },
             // NIVEL 2
             {
-                title: "Nivel 2: Multiplicación",
-                step1: "2 · X = 6",
-                step2: "X = 6 ÷ 2",
-                startLeftText: "· 2", rightText: "6",
-                moveTerm: { text: "· 2", correctOpText: "÷ 2" },
-                bridgeQuestion: { options: ["÷", "·"], correct: "÷" },
-                finalPrompt: "Resuelve la DIVISIÓN: 6 ÷ 2",
-                targetValue: 3
+                title: "Nivel 2: Decenas",
+                step1: "X + 10 = 30",
+                step2: "X = 30 - 10",
+                startLeftText: "+10", rightText: "30",
+                moveTerm: { text: "+10", correctOpText: "-10" },
+                bridgeQuestion: { options: ["-", "+"], correct: "-" },
+                finalPrompt: "Calcula la RESTA: 30 - 10",
+                targetValue: 20
             },
             {
-                title: "Nivel 2: Multiplicación",
-                step1: "3 · X = 12",
-                step2: "X = 12 ÷ 3",
-                startLeftText: "· 3", rightText: "12",
-                moveTerm: { text: "· 3", correctOpText: "÷ 3" },
-                bridgeQuestion: { options: ["÷", "·"], correct: "÷" },
-                finalPrompt: "Resuelve la DIVISIÓN: 12 ÷ 3",
-                targetValue: 4
-            },
-            {
-                title: "Nivel 2: Multiplicación",
-                step1: "5 · X = 20",
-                step2: "X = 20 ÷ 5",
-                startLeftText: "· 5", rightText: "20",
-                moveTerm: { text: "· 5", correctOpText: "÷ 5" },
-                bridgeQuestion: { options: ["÷", "-"], correct: "÷" },
-                finalPrompt: "Resuelve la DIVISIÓN: 20 ÷ 5",
-                targetValue: 4
+                title: "Nivel 2: Decenas",
+                step1: "X - 15 = 45",
+                step2: "X = 45 + 15",
+                startLeftText: "-15", rightText: "45",
+                moveTerm: { text: "-15", correctOpText: "+15" },
+                bridgeQuestion: { options: ["+", "-"], correct: "+" },
+                finalPrompt: "Calcula la SUMA: 45 + 15",
+                targetValue: 60
             },
             // NIVEL 3
             {
-                title: "Nivel 3: División a Multiplicación",
-                step1: "X ÷ 2 = 4",
-                step2: "X = 4 · 2",
-                startLeftText: "÷ 2", rightText: "4",
-                moveTerm: { text: "÷ 2", correctOpText: "· 2" },
-                bridgeQuestion: { options: ["·", "÷"], correct: "·" },
-                finalPrompt: "Calcula la MULTIPLICACIÓN: 4 · 2",
-                targetValue: 8
+                title: "Nivel 3: Intermedio",
+                step1: "X + 27 = 64",
+                step2: "X = 64 - 27",
+                startLeftText: "+27", rightText: "64",
+                moveTerm: { text: "+27", correctOpText: "-27" },
+                bridgeQuestion: { options: ["-", "+"], correct: "-" },
+                finalPrompt: "Calcula la RESTA: 64 - 27",
+                targetValue: 37
             },
             {
-                title: "Nivel 3: División a Multiplicación",
-                step1: "X ÷ 3 = 5",
-                step2: "X = 5 · 3",
-                startLeftText: "÷ 3", rightText: "5",
-                moveTerm: { text: "÷ 3", correctOpText: "· 3" },
-                bridgeQuestion: { options: ["·", "+"], correct: "·" },
-                finalPrompt: "Calcula la MULTIPLICACIÓN: 5 · 3",
-                targetValue: 15
+                title: "Nivel 3: Intermedio",
+                step1: "X - 38 = 51",
+                step2: "X = 51 + 38",
+                startLeftText: "-38", rightText: "51",
+                moveTerm: { text: "-38", correctOpText: "+38" },
+                bridgeQuestion: { options: ["+", "-"], correct: "+" },
+                finalPrompt: "Calcula la SUMA: 51 + 38",
+                targetValue: 89
+            },
+            // NIVEL 4
+            {
+                title: "Nivel 4: Centenas",
+                step1: "X + 120 = 250",
+                step2: "X = 250 - 120",
+                startLeftText: "+120", rightText: "250",
+                moveTerm: { text: "+120", correctOpText: "-120" },
+                bridgeQuestion: { options: ["-", "+"], correct: "-" },
+                finalPrompt: "Calcula la RESTA: 250 - 120",
+                targetValue: 130
             },
             {
-                title: "Nivel 3: División a Multiplicación",
-                step1: "X ÷ 4 = 6",
-                step2: "X = 6 · 4",
-                startLeftText: "÷ 4", rightText: "6",
-                moveTerm: { text: "÷ 4", correctOpText: "· 4" },
-                bridgeQuestion: { options: ["·", "-"], correct: "·" },
-                finalPrompt: "Calcula la MULTIPLICACIÓN: 6 · 4",
-                targetValue: 24
+                title: "Nivel 4: Centenas",
+                step1: "X - 150 = 300",
+                step2: "X = 300 + 150",
+                startLeftText: "-150", rightText: "300",
+                moveTerm: { text: "-150", correctOpText: "+150" },
+                bridgeQuestion: { options: ["+", "-"], correct: "+" },
+                finalPrompt: "Calcula la SUMA: 300 + 150",
+                targetValue: 450
+            },
+            // NIVEL 5
+            {
+                title: "Nivel 5: Experto",
+                step1: "X + 285 = 500",
+                step2: "X = 500 - 285",
+                startLeftText: "+285", rightText: "500",
+                moveTerm: { text: "+285", correctOpText: "-285" },
+                bridgeQuestion: { options: ["-", "+"], correct: "-" },
+                finalPrompt: "Calcula la RESTA: 500 - 285",
+                targetValue: 215
+            },
+            {
+                title: "Nivel 5: Experto",
+                step1: "X - 347 = 400",
+                step2: "X = 400 + 347",
+                startLeftText: "-347", rightText: "400",
+                moveTerm: { text: "-347", correctOpText: "+347" },
+                bridgeQuestion: { options: ["+", "-"], correct: "+" },
+                finalPrompt: "Calcula la SUMA: 400 + 347",
+                targetValue: 747
             }
         ];
 
